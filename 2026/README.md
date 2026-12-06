@@ -37,3 +37,4 @@ uv run python 2026/src/day1/pt1.py
 | [3](src/day3) | La foresta nebbiosa | `382` | `1865` |
 | [4](src/day4) | Il molo pericoloso | `8221` | `1837` |
 | [5](src/day5) | La fabbrica ritmica | `27059` | `41879145` |
+| [6](src/day6) | L'aeroporto offuscato | `1552` | `28,53` |

@@ -40,3 +40,4 @@ uv run python 2026/src/day1/pt1.py
 | [6](src/day6) | L'aeroporto offuscato | `1552` | `28,53` |
 | [7](src/day7) | Colate di lava | `14770,18422` | `10783,16349` |
 | [8](src/day8) | Il passo della parola | `gvcnrpvcfwrngvcn` | `gnfwrrncvgnfrpvg` |
+| [9](src/day9) | La gelateria tranquilla | `7937823281` | `8778441737` |

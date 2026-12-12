@@ -10,7 +10,7 @@ Soluzioni in Python. Pacchetto `aoc_2026`, membro del workspace uv della root.
   src/
     aoc_2026/reader.py  # read_input(__file__, example=False)
     dayN/
-      pt1.py, pt2.py    # una soluzione per parte
+      pt1.py, pt2.py    # una soluzione per parte (il giorno 12 ha solo pt1.py)
       input.txt         # input del puzzle
       input_example.txt # input dell'esempio
       puzzle.md         # testo originale
@@ -43,3 +43,4 @@ uv run python 2026/src/day1/pt1.py
 | [9](src/day9) | La gelateria tranquilla | `7937823281` | `8778441737` |
 | [10](src/day10) | La distesa ghiacciata | `41269702656` | `965580000` |
 | [11](src/day11) | Il magazzino sconfinato | `7647170` | `210288458120528` |
+| [12](src/day12) | Il laboratorio insondabile | `904690662860112` | — |
